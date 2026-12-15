@@ -7,6 +7,7 @@ project:
     - "_redirects"
     - "404.html"
     - site-kit
+    - "img/course-ads-otto-pointing.webp"
 
 execute:
   warning: false
@@ -34,6 +35,8 @@ book:
     right:
       - text: "GitHub"
         href: https://github.com/rsquaredacademy-publications/rdbsql/
+      - text: "Courses"
+        href: "https://app.rsquaredacademy.com/?utm_source=ebook-rdbsql&utm_medium=nav&utm_campaign=own-sites"
   chapters:
     - index.qmd
     - about.qmd
@@ -60,7 +63,12 @@ book:
 format:
   html:
     theme: cosmo
-    css: style.css
+    css:
+      - style.css
+      - includes/course-ads/course-ads.css
+    grid:
+      body-width: 700px
+      margin-width: 340px
     toc: true
     toc-depth: 3
     search: true
@@ -70,6 +78,9 @@ format:
       - includes/rsa-signup.lua
     include-in-header:
       - includes/site-kit-head.html
+    include-before-body: includes/course-ads/before.html
+    margin-footer: includes/course-ads/side.html
+    include-after-body: includes/course-ads/after.html
   pdf:
     documentclass: book
     toc-depth: 3
