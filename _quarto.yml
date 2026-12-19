@@ -19,7 +19,7 @@ sitemap: true
 book:
   title: "R, Databases & SQL"
   author: "Aravind Hebbali"
-  date: last-modified
+  date: "2026-11-01" # change by hand when the text changes; last-modified moved it at every rebuild
   description: "R DBI tutorial: connect R to SQLite, query with dbplyr and SQL — free 2-hour primer before R4DS."
   # Social metadata lives under `book:`, not `website:`, in a book project
   # (https://quarto.org/docs/websites/website-tools.html#social-metadata).
