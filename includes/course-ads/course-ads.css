@@ -8,7 +8,9 @@
 }
 .rsa-course-bar:hover, .rsa-course-bar:focus-visible { background: #1e40af; color: #ffffff; text-decoration: none; }
 .rsa-course-bar:focus-visible { outline: 2px solid #ffffff; outline-offset: -4px; }
-.rsa-course-bar-cta { font-weight: 700; }
+.rsa-course-bar-cta { font-weight: 700; white-space: nowrap; }
+section.rsa-codecard p.rsa-second { margin: 12px 0 0; font-size: 15px; line-height: 1.4; color: #e2e8f0; }
+section.rsa-codecard p.rsa-second a { color: #93c5fd; text-decoration: underline; }
 .rsa-course-bar:hover .rsa-course-bar-cta, .rsa-course-bar:focus-visible .rsa-course-bar-cta { text-decoration: underline; }
 @media (max-width: 600px) { .rsa-course-bar { font-size: 14px; padding: 8px 12px; } }
 

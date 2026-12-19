@@ -36,7 +36,7 @@ book:
       - text: "GitHub"
         href: https://github.com/rsquaredacademy-publications/rdbsql/
       - text: "Courses"
-        href: "https://app.rsquaredacademy.com/?utm_source=ebook-rdbsql&utm_medium=nav&utm_campaign=own-sites"
+        href: "https://www.rsquaredacademy.com/courses/?utm_source=ebook-rdbsql&utm_medium=nav&utm_campaign=own-sites"
   chapters:
     - index.qmd
     - about.qmd
