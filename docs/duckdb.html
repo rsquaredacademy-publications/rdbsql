@@ -82,7 +82,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2b36e6464939c0f3b701ac9a7462a734.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0305b1a322bd96943281bfeaa4795bd5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -118,6 +118,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="includes/course-ads/course-ads.css">
 <meta property="og:title" content="Appendix B — DuckDB + Parquet – R, Databases &amp; SQL">
 <meta property="og:description" content="R DBI tutorial: connect R to SQLite, query with dbplyr and SQL — free 2-hour primer before R4DS.">
 <meta property="og:image" content="https://rdbsql.rsquaredacademy.com/img/social-card.png">
@@ -153,6 +154,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li class="nav-item">
     <a class="nav-link" href="https://github.com/rsquaredacademy-publications/rdbsql/"> 
 <span class="menu-text">GitHub</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.rsquaredacademy.com/courses/?utm_source=ebook-rdbsql&amp;utm_medium=nav&amp;utm_campaign=own-sites"> 
+<span class="menu-text">Courses</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -282,9 +287,35 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#sqlite-or-duckdb" id="toc-sqlite-or-duckdb" class="nav-link" data-scroll-target="#sqlite-or-duckdb"><span class="header-section-number">B.4</span> SQLite or DuckDB?</a></li>
   </ul>
 </nav>
-    </div>
+    <div class="quarto-margin-footer"><div class="margin-footer-item">
+<section class="rsa-course-footer rsa-course-side rsa-codecard" aria-label="Free course: Intro to SQL">
+<h2 class="rsa-big anchorjs-ignore">Write the code.<br>See the result.</h2>
+<p class="rsa-promise">A free interactive course with business data, in your browser.</p>
+<div class="rsa-editor" role="img" aria-label="SQL code in products.sql selects product_name and unit_price from products, orders by unit_price descending and limits to 3. Output: Active Noise Cancelling Headphones 3999; Compact Mechanical Keyboard 2999; Smart Fitness Tracker Band 2799.">
+<div class="rsa-etab"><span class="rsa-efile">products.sql</span><span class="rsa-run">▶ Run</span></div>
+<pre class="rsa-code" aria-hidden="true"><span class="t-f">SELECT</span> product_name, unit_price
+<span class="t-f">FROM</span> products
+<span class="t-f">ORDER BY</span> unit_price <span class="t-f">DESC</span>
+<span class="t-f">LIMIT</span> <span class="t-n">3</span>;</pre>
+<div class="rsa-out" aria-hidden="true"><span class="rsa-outlabel">Output</span>
+<div class="rsa-sql-output">
+<span class="rsa-othead">product_name</span><span class="rsa-othead rsa-oval">unit_price</span>
+<span>Active Noise Cancelling Headphones</span><span class="rsa-oval">3999</span>
+<span>Compact Mechanical Keyboard</span><span class="rsa-oval">2999</span>
+<span>Smart Fitness Tracker Band</span><span class="rsa-oval">2799</span>
+</div>
+</div>
+</div>
+<a class="rsa-offer" aria-label="Start Intro to SQL free" href="https://app.rsquaredacademy.com/intro-sql/why-sql?utm_source=ebook-rdbsql&amp;utm_medium=footer&amp;utm_campaign=own-sites"><span class="rsa-offer-text">Free course<br><b>Intro to SQL</b></span><span class="rsa-offer-cta">Start free →</span></a>
+<p class="rsa-second">New to R? <a href="https://app.rsquaredacademy.com/intro-r/why-r?utm_source=ebook-rdbsql&amp;utm_medium=footer&amp;utm_campaign=own-sites">Introduction to R</a> is free too.</p>
+</section>
+
+</div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<nav class="rsa-course-nav" aria-label="Free course: Intro to SQL">
+<a class="rsa-course-bar" href="https://app.rsquaredacademy.com/intro-sql/why-sql?utm_source=ebook-rdbsql&amp;utm_medium=bar&amp;utm_campaign=own-sites">Learn SQL in your browser, with data from an online shop. <span class="rsa-course-bar-cta">Free course →</span></a>
+</nav>
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./production.html">Appendices</a></li><li class="breadcrumb-item"><a href="./duckdb.html"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">DuckDB + Parquet</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -400,6 +431,53 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 
 </main> <!-- /main -->
+<nav class="rsa-course-wrap" aria-label="Free course: Intro to SQL">
+<section class="rsa-course-card rsa-hero rsa-codecard" aria-label="Free course: Intro to SQL">
+<div class="rsa-hero-in">
+<img class="rsa-otto" src="./img/course-ads-otto-pointing.webp" width="240" height="351" loading="lazy" alt="Otto, the Rsquared Academy mascot, pointing at the course">
+<h2 class="rsa-big anchorjs-ignore">Write the code.<br>See the result.</h2>
+<p class="rsa-promise">A free interactive course with business data, in your browser.</p>
+<div class="rsa-editor" role="img" aria-label="SQL code in products.sql selects product_name and unit_price from products, orders by unit_price descending and limits to 3. Output: Active Noise Cancelling Headphones 3999; Compact Mechanical Keyboard 2999; Smart Fitness Tracker Band 2799.">
+<div class="rsa-etab"><span class="rsa-efile">products.sql</span><span class="rsa-run">▶ Run</span></div>
+<pre class="rsa-code" aria-hidden="true"><span class="t-f">SELECT</span> product_name, unit_price
+<span class="t-f">FROM</span> products
+<span class="t-f">ORDER BY</span> unit_price <span class="t-f">DESC</span>
+<span class="t-f">LIMIT</span> <span class="t-n">3</span>;</pre>
+<div class="rsa-out" aria-hidden="true"><span class="rsa-outlabel">Output</span>
+<div class="rsa-sql-output">
+<span class="rsa-othead">product_name</span><span class="rsa-othead rsa-oval">unit_price</span>
+<span>Active Noise Cancelling Headphones</span><span class="rsa-oval">3999</span>
+<span>Compact Mechanical Keyboard</span><span class="rsa-oval">2999</span>
+<span>Smart Fitness Tracker Band</span><span class="rsa-oval">2799</span>
+</div>
+</div>
+</div>
+<a class="rsa-offer" aria-label="Start Intro to SQL free" href="https://app.rsquaredacademy.com/intro-sql/why-sql?utm_source=ebook-rdbsql&amp;utm_medium=card&amp;utm_campaign=own-sites"><span class="rsa-offer-text">Free course<br><b>Intro to SQL</b></span><span class="rsa-offer-cta">Start free →</span></a>
+<p class="rsa-second">New to R? <a href="https://app.rsquaredacademy.com/intro-r/why-r?utm_source=ebook-rdbsql&amp;utm_medium=card&amp;utm_campaign=own-sites">Introduction to R</a> is free too.</p>
+</div>
+</section>
+<section class="rsa-course-footer rsa-codecard" aria-label="Free course: Intro to SQL">
+<h2 class="rsa-big anchorjs-ignore">Write the code.<br>See the result.</h2>
+<p class="rsa-promise">A free interactive course with business data, in your browser.</p>
+<div class="rsa-editor" role="img" aria-label="SQL code in products.sql selects product_name and unit_price from products, orders by unit_price descending and limits to 3. Output: Active Noise Cancelling Headphones 3999; Compact Mechanical Keyboard 2999; Smart Fitness Tracker Band 2799.">
+<div class="rsa-etab"><span class="rsa-efile">products.sql</span><span class="rsa-run">▶ Run</span></div>
+<pre class="rsa-code" aria-hidden="true"><span class="t-f">SELECT</span> product_name, unit_price
+<span class="t-f">FROM</span> products
+<span class="t-f">ORDER BY</span> unit_price <span class="t-f">DESC</span>
+<span class="t-f">LIMIT</span> <span class="t-n">3</span>;</pre>
+<div class="rsa-out" aria-hidden="true"><span class="rsa-outlabel">Output</span>
+<div class="rsa-sql-output">
+<span class="rsa-othead">product_name</span><span class="rsa-othead rsa-oval">unit_price</span>
+<span>Active Noise Cancelling Headphones</span><span class="rsa-oval">3999</span>
+<span>Compact Mechanical Keyboard</span><span class="rsa-oval">2999</span>
+<span>Smart Fitness Tracker Band</span><span class="rsa-oval">2799</span>
+</div>
+</div>
+</div>
+<a class="rsa-offer" aria-label="Start Intro to SQL free" href="https://app.rsquaredacademy.com/intro-sql/why-sql?utm_source=ebook-rdbsql&amp;utm_medium=footer&amp;utm_campaign=own-sites"><span class="rsa-offer-text">Free course<br><b>Intro to SQL</b></span><span class="rsa-offer-cta">Start free →</span></a>
+<p class="rsa-second">New to R? <a href="https://app.rsquaredacademy.com/intro-r/why-r?utm_source=ebook-rdbsql&amp;utm_medium=footer&amp;utm_campaign=own-sites">Introduction to R</a> is free too.</p>
+</section>
+</nav>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
